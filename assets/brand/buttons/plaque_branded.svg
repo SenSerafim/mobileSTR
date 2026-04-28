@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- background frame — "плашка с точками" (plaque with dots referring to fasteners) -->
+  <rect x="20" y="20" width="760" height="560" rx="60" ry="60" fill="none" stroke="#F0F0F0" stroke-width="12"/>
+  <!-- 4 corner dots -->
+  <circle cx="70"  cy="70"  r="14" fill="#F0F0F0"/>
+  <circle cx="730" cy="70"  r="14" fill="#F0F0F0"/>
+  <circle cx="70"  cy="530" r="14" fill="#F0F0F0"/>
+  <circle cx="730" cy="530" r="14" fill="#F0F0F0"/>
+</svg>

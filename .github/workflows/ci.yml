@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [dev, main]
+  push:
+    branches: [dev-frontend]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.41.6'
+          cache: true
+
+      - name: Pub get
+        run: flutter pub get
+
+      - name: Codegen
+        run: dart run build_runner build --delete-conflicting-outputs
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Test
+        run: flutter test --coverage
+
+      - name: Coverage gate (lib/core ≥ 60%)
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y lcov
+          lcov --extract coverage/lcov.info 'lib/core/*' -o coverage/core.info
+          total=$(lcov --summary coverage/core.info 2>&1 | awk '/lines\.*:/ {gsub("%","",$2); print $2; exit}')
+          echo "lib/core/ coverage: ${total}%"
+          awk -v t="$total" 'BEGIN { if (t+0 < 60) { exit 1 } }'
+
+      - name: Build debug APK
+        run: |
+          flutter build apk --debug \
+            --dart-define=APP_ENV=dev \
+            --dart-define=API_BASE_URL=https://dev.doctorstroy.ru/api/v1
+
+      - name: Upload coverage
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: coverage/lcov.info
+          if-no-files-found: ignore

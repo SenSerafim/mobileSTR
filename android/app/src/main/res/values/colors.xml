@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Copper accent из Industrial Modern палитры (apps/web/design-system/MASTER.md). -->
+    <color name="notificationColor">#B87333</color>
+	<color name="ic_launcher_background">#EDE939</color>
+</resources>

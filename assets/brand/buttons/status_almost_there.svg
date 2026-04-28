@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" width="460" height="100">
+  <rect x="2" y="2" width="456" height="96" rx="48" ry="48" fill="#FFDDAD"/>
+  <circle cx="40" cy="50" r="24" fill="#E1870B"/><path d="M40 37 V52" stroke="#FFDDAD" stroke-width="4" stroke-linecap="round"/><circle cx="40" cy="60" r="2.5" fill="#FFDDAD"/>
+  <text x="90" y="62" font-family="'GT Walsheim',-apple-system,system-ui,Arial,sans-serif" font-weight="700" font-size="30" fill="#E1870B">Почти у вас</text>
+</svg>

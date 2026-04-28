@@ -1,0 +1,7 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Доктор Строй",
+  "@appTitle": {
+    "description": "Application title"
+  }
+}

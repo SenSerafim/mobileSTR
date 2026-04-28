@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Primary API: https://dev.doctorstroy.ru (TLS via system trust — no exception needed).
+  Cleartext exceptions remain for direct-to-gateway fallback on the dev VM
+  (111.88.157.208:3000) and for running against a local backend.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Backend VM direct (bypasses nginx TLS) -->
+        <domain includeSubdomains="true">111.88.157.208</domain>
+        <!-- Android emulator loopback -->
+        <domain includeSubdomains="true">10.0.2.2</domain>
+        <!-- Local dev -->
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">127.0.0.1</domain>
+    </domain-config>
+
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

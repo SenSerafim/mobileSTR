@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" width="460" height="100">
+  <rect x="2" y="2" width="456" height="96" rx="48" ry="48" fill="#CAD8FF"/>
+  <circle cx="40" cy="50" r="24" fill="#2154D4"/><path d="M32 50 H48 M40 42 V58" stroke="#CAD8FF" stroke-width="4" stroke-linecap="round"/>
+  <text x="90" y="62" font-family="'GT Walsheim',-apple-system,system-ui,Arial,sans-serif" font-weight="700" font-size="30" fill="#2154D4">Заказ принят</text>
+</svg>

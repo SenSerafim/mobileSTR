@@ -1,0 +1,143 @@
+name: str_mobile
+description: "STR mobile client app"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Routing
+  go_router: ^14.2.7
+
+  # Network
+  dio: ^5.7.0
+  dio_smart_retry: ^6.0.0
+
+  # Models / codegen
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+  fpdart: ^1.1.0
+
+  # Storage
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.2
+  hive_ce: ^2.7.0
+  hive_ce_flutter: ^2.0.0
+
+  # UI
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.0.10+1
+  google_fonts: ^6.2.1
+  photo_view: ^0.15.0
+  shimmer: ^3.0.0
+  cupertino_icons: ^1.0.8
+
+  # Forms / input
+  formz: ^0.7.0
+  mask_text_input_formatter: ^2.9.0
+
+  # Permissions / device
+  connectivity_plus: ^6.0.5
+  geolocator: ^13.0.1
+  permission_handler: ^11.3.1
+  image_picker: ^1.1.2
+  app_links: ^6.3.2
+  local_auth: ^2.3.0
+
+  # Firebase
+  firebase_core: ^3.4.1
+  firebase_messaging: ^15.1.1
+  firebase_analytics: ^11.3.1
+  firebase_crashlytics: ^4.1.1
+  flutter_local_notifications: ^17.2.2
+
+  # i18n / formatting
+  intl: ^0.20.2
+
+  # Utilities
+  logger: ^2.4.0
+  collection: ^1.18.0
+  url_launcher: ^6.3.2
+  package_info_plus: ^8.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+  very_good_analysis: ^6.0.0
+  build_runner: ^2.4.13
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.4.3
+  custom_lint: ^0.7.0
+  riverpod_lint: ^2.6.0
+  hive_ce_generator: ^1.7.0
+  mocktail: ^1.0.4
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/brand/logos/appicon_yellow_fullbleed.png"
+  adaptive_icon_background: "#EDE939"
+  adaptive_icon_foreground: "assets/brand/logos/appicon_yellow_transparent.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/lottie/
+    # Brandbook kit (Choice Studio, 2nd iteration, 17.04.2026).
+    # Paths are consumed via `lib/core/theme/brand_assets.dart`.
+    - assets/brand/logos/
+    - assets/brand/logos/svg/
+    - assets/brand/icons/ui/
+    - assets/brand/icons/services/
+    - assets/brand/mascot/
+    - assets/brand/images/photos/
+    - assets/brand/images/photos/catalog/
+    - assets/brand/images/ui_screens/
+    - assets/brand/buttons/
+    - assets/brand/fonts/GTWalsheim/
+
+  fonts:
+    - family: GTWalsheim
+      fonts:
+        - asset: assets/brand/fonts/GTWalsheim/GT-Walsheim-Regular.ttf
+          weight: 400
+        - asset: assets/brand/fonts/GTWalsheim/GT-Walsheim-Regular-Oblique.ttf
+          weight: 400
+          style: italic
+        - asset: assets/brand/fonts/GTWalsheim/GT-Walsheim-Medium.ttf
+          weight: 500
+        - asset: assets/brand/fonts/GTWalsheim/GT-Walsheim-Medium-Oblique.ttf
+          weight: 500
+          style: italic
+        - asset: assets/brand/fonts/GTWalsheim/GT-Walsheim-Bold.ttf
+          weight: 700
+        - asset: assets/brand/fonts/GTWalsheim/GT-Walsheim-Bold-Oblique.ttf
+          weight: 700
+          style: italic
+        - asset: assets/brand/fonts/GTWalsheim/GT-Walsheim-Black.ttf
+          weight: 900
+        - asset: assets/brand/fonts/GTWalsheim/GT-Walsheim-Black-Oblique.ttf
+          weight: 900
+          style: italic

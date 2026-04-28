@@ -1,0 +1,19 @@
+targets:
+  $default:
+    builders:
+      freezed:
+        generate_for:
+          - lib/**/*.dart
+      json_serializable:
+        options:
+          explicit_to_json: true
+          field_rename: none
+          include_if_null: false
+        generate_for:
+          - lib/**/*.dart
+      riverpod_generator:
+        generate_for:
+          - lib/**/*.dart
+      hive_ce_generator:
+        generate_for:
+          - lib/**/*.dart

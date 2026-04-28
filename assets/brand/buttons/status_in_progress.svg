@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" width="460" height="100">
+  <rect x="2" y="2" width="456" height="96" rx="48" ry="48" fill="#FBCBCD"/>
+  <circle cx="40" cy="50" r="22" fill="#C5242C"/><path d="M31 42 A10 10 0 1 1 31 58" stroke="#FBCBCD" stroke-width="4" fill="none" stroke-linecap="round"/><polygon points="31,40 28,50 38,44" fill="#FBCBCD"/>
+  <text x="90" y="62" font-family="'GT Walsheim',-apple-system,system-ui,Arial,sans-serif" font-weight="700" font-size="30" fill="#C5242C">Идёт работа</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" width="460" height="100">
+  <rect x="2" y="2" width="456" height="96" rx="48" ry="48" fill="#B9EBC8"/>
+  <circle cx="40" cy="50" r="24" fill="#06A438"/><path d="M30 50 L38 58 L52 42" stroke="#B9EBC8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="90" y="62" font-family="'GT Walsheim',-apple-system,system-ui,Arial,sans-serif" font-weight="700" font-size="30" fill="#06A438">Всё готово</text>
+</svg>

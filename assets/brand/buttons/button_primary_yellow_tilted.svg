@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 180" width="500" height="180">
+  <g transform="rotate(-6 250 90)">
+    <rect x="40" y="40" width="420" height="112" rx="56" ry="56" fill="#EDE939"/>
+    <text x="250" y="115" text-anchor="middle" font-family="'GT Walsheim',-apple-system,system-ui,Arial,sans-serif" font-weight="700" font-size="42" fill="#000">Починить</text>
+    <polygon points="450,152 490,170 460,175" fill="#000"/>
+  </g>
+</svg>
